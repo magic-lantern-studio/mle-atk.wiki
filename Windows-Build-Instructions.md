@@ -1,4 +1,4 @@
-The Magic Lantern Digital Authoring Toolkit may be built using Visual Studio 2022.
+The Magic Lantern Authoring Toolkit may be built using Visual Studio 2022.
 
 These instructions build the ATK for the Magic Lantern Studio SDK and tools.
 
