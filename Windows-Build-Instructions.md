@@ -22,7 +22,7 @@ These instructions build the Magic Lantern ATK libraries for the Windows platfor
 These instructions build the Magic Lantern Studio Authoring Toolkit, ATK, for the Inventor platform. 
 
   * Visual Studio 2022 Solution: _"%MLE_HOME%\ATK\win32\build\msvc17\ATK.sln"_
-  * Visual Studio 2017 Solution: _"%MLE_HOME%\ATK\win32\build\msvc15\ATK.sln"_ (**Obsolete**
+  * Visual Studio 2017 Solution: _"%MLE_HOME%\ATK\win32\build\msvc15\ATK.sln"_ (**Obsolete**)
   * Visual Studio 2010 Solution: _"%MLE_HOME%\ATK\win32\build\msvc10\ATK.sln"_ (**Obsolete**)
   * Visual Studio 2005 Solution: _"%MLE_HOME%\ATK\win32\build\msvc8\ATK.sln"_ (**Obsolete**)
   * Visual Studio v6.0 Workspace: _"%MLE_HOME%\ATK\win32\build\msvc6\ATK.dsw"_ (**Obsolete**) 
