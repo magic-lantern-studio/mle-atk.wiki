@@ -4,7 +4,7 @@ An installer project is available for generating MSI packages for the Windows pl
 
 # WIX Project for MSI Packages
 
-This is the preferred way to build the MSI packages for the Magic Lantern Runtime Engine libraries.
+This is the preferred way to build the MSI packages for the Magic Lantern Authoring Toolkit libraries.
 
 ## Build mleatk Release Package
 
