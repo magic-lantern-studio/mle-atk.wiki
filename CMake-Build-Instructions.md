@@ -25,7 +25,7 @@ The player source (`MlePlayer.cxx`) includes the 3D set and camera role headers 
 3. roles
 4. sets
 
-See [*Building mle-parts with CMake*](https://github.com/magic-lantern-studio/mle-parts/wiki/CMake-Build-Instructions) for the steps, including how to build the Coin and SoXt libraries that the roles and sets need. Only the headers installed by these parts are needed to build `libmleatk`.
+See [*CMake Build Instructions*](https://github.com/magic-lantern-studio/mle-parts/wiki/CMake-Build-Instructions) for the steps, including how to build the Coin and SoXt libraries that the roles and sets need. Only the headers installed by these parts are needed to build `libmleatk`.
 
 ### Environment
 
