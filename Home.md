@@ -15,3 +15,8 @@ Legacy documentation can still be found on the SourceForge wiki at:
 
 # Build Status
 
+Here is the continuous integration status for the Magic Lantern Authoring Toolkit.
+
+Action CI for Ubuntu 24.04 LTS 64-bit: 
+<a href="https://github.com/magic-lantern-studio/mle-atk/actions/workflows/continuous-integration-ubuntu-24.04.yml"><img src="https://github.com/magic-lantern-studio/mle-atk/actions/workflows/continuous-integration-ubuntu-24.04.yml/badge.svg" alt="Build (Ubuntu 24.04)">
+</a>
