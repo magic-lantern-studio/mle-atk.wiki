@@ -20,3 +20,15 @@ Here is the continuous integration status for the Magic Lantern Authoring Toolki
 Action CI for Ubuntu 24.04 LTS 64-bit: 
 <a href="https://github.com/magic-lantern-studio/mle-atk/actions/workflows/continuous-integration-ubuntu-24.04.yml"><img src="https://github.com/magic-lantern-studio/mle-atk/actions/workflows/continuous-integration-ubuntu-24.04.yml/badge.svg" alt="Build (Ubuntu 24.04)">
 </a>
+
+Action CI for Windows (Visual Studio 2022): 
+<a href="https://github.com/magic-lantern-studio/mle-atk/actions/workflows/continuous-integration-windows-msvc17.yml"><img src="https://github.com/magic-lantern-studio/mle-atk/actions/workflows/continuous-integration-windows-msvc17.yml/badge.svg" alt="Build (Windows, Visual Studio 2022)">
+</a>
+
+# Unit Tests
+
+Here is the unit test status for the Magic Lantern Authoring Toolkit.
+
+Action Unit Tests for Ubuntu 24.04 LTS 64-bit: 
+<a href="https://github.com/magic-lantern-studio/mle-atk/actions/workflows/unit-tests-ubuntu-24.04.yml"><img src="https://github.com/magic-lantern-studio/mle-atk/actions/workflows/unit-tests-ubuntu-24.04.yml/badge.svg" alt="Unit Tests (Ubuntu 24.04)">
+</a>
