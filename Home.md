@@ -30,6 +30,6 @@ CI for Windows (Visual Studio 2022):
 
 Here is the unit test status for the Magic Lantern Authoring Toolkit.
 
-Action Unit Tests for Ubuntu 24.04 LTS 64-bit: 
+Unit Tests for Ubuntu 24.04 LTS 64-bit: 
 <a href="https://github.com/magic-lantern-studio/mle-atk/actions/workflows/unit-tests-ubuntu-24.04.yml"><img src="https://github.com/magic-lantern-studio/mle-atk/actions/workflows/unit-tests-ubuntu-24.04.yml/badge.svg" alt="Unit Tests (Ubuntu 24.04)">
 </a>
