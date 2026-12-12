@@ -14,6 +14,10 @@ Legacy documentation can still be found on the SourceForge wiki at:
 
 [SourceForge Project Wiki](https://sourceforge.net/p/wz-mle/mlewiki/Main_Page/)
 
+## API Reference
+
+The [API reference](https://magic-lantern-studio.github.io/mle-atk/) describes the public headers of the Linux library, libmleatk. It is also available as Unix manual pages.
+
 # Build Status
 
 Here is the continuous integration status for the Magic Lantern Authoring Toolkit.
